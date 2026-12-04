@@ -1,0 +1,24 @@
+{
+  "name": "gpr-sportdata",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Haalt voetbal- en F1-data op bij API-Sports, cachet die in S3 en levert JSON en RSS aan het CMS van GPR Sportradio. Amplify Gen 2.",
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit -p amplify"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.25.1",
+    "@aws-amplify/backend-cli": "^1.10.1",
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^22.10.0",
+    "aws-cdk-lib": "^2.278.0",
+    "constructs": "^10.6.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1184.0"
+  }
+}
