@@ -28,7 +28,8 @@ function safeEqual(a: string, b: string) {
 export function checkAccess(event: UrlEvent, cmsKey: string, allowedIps: string): Res | undefined {
   const allowed = allowedIps.split(',').map((s) => s.trim()).filter(Boolean);
   if (allowed.length && !allowed.includes(event.requestContext.http.sourceIp)) return json(403, { error: 'IP-adres niet toegestaan' });
-  const given = event.headers?.['x-api-key'] ?? '';
+  // Header voor het CMS; ?key= als alternatief zodat je de feeds ook in een browser kunt openen.
+  const given = event.headers?.['x-api-key'] || event.queryStringParameters?.key || '';
   if (!cmsKey || !given || !safeEqual(given, cmsKey)) return json(401, { error: 'Ongeldige of ontbrekende x-api-key' });
   return undefined;
 }

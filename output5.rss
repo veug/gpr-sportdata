@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GPR Sportradio - Formule 1</title>
+    <link>https://www.gpr-sportradio.nl</link>
+    <description>Programma, uitslagen, startopstelling en kampioenschap voor nieuwsbulletins</description>
+    <language>nl-nl</language>
+    <lastBuildDate>Fri, 04 Dec 2026 11:30:14 GMT</lastBuildDate>
+    <item>
+      <title>Abu Dhabi Grand Prix, eerste vrije training: Max Verstappen snelste</title>
+      <description>1. Max Verstappen (Red Bull Racing), 2. Charles Leclerc (Scuderia Ferrari), 3. Lewis Hamilton (Scuderia Ferrari).</description>
+      <category>Formule 1</category>
+      <guid isPermaLink="false">uitslag-2619</guid>
+      <pubDate>Fri, 04 Dec 2026 11:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Abu Dhabi Grand Prix: programma</title>
+      <description>Yas Marina Circuit, Yas Marina, Abou Dabi , United Arab Emirates. Tweede vrije training: vr 4 dec, 14:00; Derde vrije training: za 5 dec, 11:30; Kwalificatie 1: za 5 dec, 15:00; Kwalificatie 2: za 5 dec, 15:22; Kwalificatie 3: za 5 dec, 15:42; Race: zo 6 dec, 14:00.</description>
+      <category>Formule 1</category>
+      <guid isPermaLink="false">programma-23-2026-6</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:00 GMT</pubDate>
+      <enclosure url="https://media.api-sports.io/formula-1/circuits/23.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

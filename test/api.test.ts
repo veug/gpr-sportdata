@@ -59,4 +59,7 @@ test('toegang: key verplicht, IP-allowlist optioneel', () => {
   assert.equal(checkAccess(e('geheim', '9.9.9.9'), 'geheim', '1.2.3.4, 5.6.7.8')?.statusCode, 403);
   assert.equal(checkAccess(e('geheim', '5.6.7.8'), 'geheim', '1.2.3.4, 5.6.7.8'), undefined);
   assert.equal(checkAccess(e('x'), '', '')?.statusCode, 401, 'zonder ingestelde key altijd dicht');
+  const viaUrl = (key: string): UrlEvent => ({ rawPath: '/football', headers: {}, queryStringParameters: { key }, requestContext: { http: { method: 'GET', sourceIp: '1.2.3.4' } } });
+  assert.equal(checkAccess(viaUrl('geheim'), 'geheim', ''), undefined, '?key= werkt in de browser');
+  assert.equal(checkAccess(viaUrl('fout'), 'geheim', '')?.statusCode, 401);
 });
